@@ -56,6 +56,7 @@ A more recent version (with less typos) can be found [here](https://thibjrd.gith
 * *Reduction by stages for finite W-algebras* (October 2022). ["Workshop in quantum symmetries"](https://sites.google.com/view/crm-2022-qs/home), Centre de recherche en mathématiques, Montréal, Canada. 
 
 ### Seminars
+* *A decomposition theorem for minimal W-algebras in type A* (December 2026). ["Geometry, algebra, dynamic and topology seminar"](https://math.ube.fr/agenda/thibault-juillard-tba), Université de Bourgogne-Europe, Dijon, France.
 * *A decomposition theorem for minimal W-algebras in type A* (November 2026). "Algebra seminar", University of Jena, Germany.
 * *A decomposition theorem for minimal W-algebras in type A* (November 2026). "Representation theory seminar", Friedrich-Alexander-University, Erlangen, Germany.
 * *A decomposition theorem for minimal W-algebras in type A* (September 2026). "Algebra seminar", School of Mathematics and Statistics, Glasgow, Scotland.
